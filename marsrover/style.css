@@ -1,0 +1,590 @@
+/* Style xhanges */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #101522;
+    background-image: radial-gradient(circle at 15% 10%, #202b42 0, transparent 28%);
+    color: #f4f1eb;
+    line-height: 1.7;
+}
+
+a {
+    color: #ffad83;
+    transition: color 0.2s ease;
+}
+
+a:focus,
+button:focus {
+    outline: 3px solid #ffd08a;
+    outline-offset: 4px;
+}
+
+/* Header and navigation */
+.site-header {
+    background-color: rgba(18, 25, 40, 0.96);
+    padding: 16px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #354158;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand strong {
+    color: #ff9367;
+}
+
+.brand-mark {
+    display: inline-block;
+    border: 2px solid #ff9367;
+    border-radius: 50%;
+    padding: 4px 9px;
+    margin-right: 8px;
+}
+
+.primary-nav a {
+    color: #f4f1eb;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+.primary-nav a:hover {
+    color: #ffad83;
+}
+
+.theme-toggle,
+.menu-toggle {
+    background-color: #303d55;
+    color: white;
+    border: 1px solid #65718a;
+    padding: 9px 13px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.theme-toggle:hover,
+.menu-toggle:hover {
+    background-color: #465570;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* Home section */
+.hero {
+    min-height: 550px;
+    padding: 70px 5%;
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(90deg, rgba(8, 13, 24, 0.88), rgba(8, 13, 24, 0.25)),
+        url("https://images-assets.nasa.gov/image/PIA00407/PIA00407~orig.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: #ffad83;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 58px;
+    margin-bottom: 18px;
+}
+
+h1 span {
+    color: #ffad83;
+}
+
+.hero-intro {
+    font-size: 18px;
+    max-width: 550px;
+    color: #e1e5ed;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    margin-top: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+}
+
+.button-primary {
+    background-color: #ff9a70;
+    color: #17131a;
+}
+
+.button-primary:hover {
+    background-color: #ffc09e;
+}
+
+.button-light {
+    background-color: #f4f1eb;
+    color: #17131a;
+}
+
+.hero-note {
+    margin-top: 45px;
+    font-size: 13px;
+    color: #d1d7e2;
+}
+
+/* General section styles */
+.section-wrap {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.intro,
+.timeline-section,
+.gallery-section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    margin-top: 5px;
+}
+
+.section-heading > p:last-child {
+    color: #c0c8d6;
+}
+
+.intro-grid {
+    display: flex;
+    gap: 40px;
+}
+
+.intro-lead {
+    font-size: 25px;
+    font-weight: bold;
+    flex: 1;
+}
+
+.intro-copy {
+    flex: 1;
+    color: #c4cbd7;
+}
+
+.fact-strip {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-top: 1px solid #46516a;
+    border-bottom: 1px solid #46516a;
+    margin-top: 35px;
+}
+
+.fact-strip div {
+    padding: 15px;
+}
+
+.fact-strip strong {
+    display: block;
+    color: #ffad83;
+    font-size: 27px;
+}
+
+.fact-strip span,
+.small-note {
+    color: #c0c8d6;
+    font-size: 13px;
+}
+
+/* Rover sections */
+.rovers-section,
+.discoveries-section {
+    background-color: #171f30;
+    padding: 75px 0;
+}
+
+.section-heading-light > p:last-child {
+    color: #c4cbd7;
+}
+
+.rover-card {
+    display: flex;
+    background-color: #222e43;
+    margin-top: 28px;
+    border: 1px solid #394862;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rover-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.28);
+}
+
+.rover-image {
+    width: 50%;
+    min-height: 350px;
+    background-size: cover;
+    background-position: center;
+}
+
+.rover-sojourner {
+    background-image: url("https://images-assets.nasa.gov/image/PIA01122/PIA01122~orig.jpg");
+}
+
+.rover-spirit {
+    background-image: url("https://images-assets.nasa.gov/image/PIA05279/PIA05279~orig.jpg");
+}
+
+.rover-curiosity {
+    background-image: url("https://images-assets.nasa.gov/image/PIA16091/PIA16091~orig.jpg");
+}
+
+.rover-perseverance {
+    background-image: url("https://images-assets.nasa.gov/image/PIA24428/PIA24428~orig.jpg");
+}
+
+.rover-content {
+    width: 50%;
+    padding: 35px;
+}
+
+.rover-number {
+    color: #ffad83;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.rover-content h3 {
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+
+.rover-tagline {
+    color: #ffad83;
+    font-weight: bold;
+}
+
+.rover-content > p {
+    color: #d0d6e0;
+}
+
+.mission-data {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.mission-data div {
+    flex: 1;
+    min-width: 100px;
+}
+
+.mission-data dt {
+    color: #ffad83;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.mission-data dd {
+    margin-left: 0;
+    font-size: 13px;
+}
+
+.discovery {
+    border-left: 3px solid #ff9367;
+    padding-left: 12px;
+}
+
+/* Timeline */
+.timeline {
+    border-left: 2px solid #ff9367;
+    padding-left: 25px;
+    list-style: none;
+}
+
+.timeline li {
+    margin-bottom: 30px;
+}
+
+.timeline time {
+    color: #ffad83;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.timeline h3 {
+    margin-bottom: 5px;
+}
+
+.timeline p {
+    color: #c0c8d6;
+    margin-top: 0;
+}
+
+/* Discoveries and gallery */
+.discovery-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.discovery-card {
+    flex: 1;
+    padding: 25px;
+    border: 1px solid #3d4b65;
+    border-radius: 10px;
+    background-color: #222e43;
+    transition: transform 0.2s ease;
+}
+
+.discovery-card:hover {
+    transform: translateY(-4px);
+}
+
+.discovery-card span {
+    color: #ffad83;
+    font-weight: bold;
+}
+
+.discovery-card h3 {
+    margin-top: 25px;
+}
+
+.discovery-card p {
+    color: #c4cbd7;
+}
+
+.gallery-grid {
+    display: flex;
+    gap: 15px;
+}
+
+.gallery-item {
+    flex: 1;
+    min-height: 250px;
+    display: flex;
+    align-items: end;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.02);
+    color: #ffd0b6;
+}
+
+.gallery-one {
+    background-image: linear-gradient(transparent, #000), url("https://images-assets.nasa.gov/image/PIA00407/PIA00407~orig.jpg");
+}
+
+.gallery-two {
+    background-image: linear-gradient(transparent, #000), url("https://images-assets.nasa.gov/image/PIA16091/PIA16091~orig.jpg");
+}
+
+.gallery-three {
+    background-image: linear-gradient(transparent, #000), url("https://images-assets.nasa.gov/image/PIA24428/PIA24428~orig.jpg");
+}
+
+.gallery-item small {
+    display: block;
+}
+
+.gallery-credit {
+    color: #c0c8d6;
+    font-size: 13px;
+}
+
+/* Closing section and footer */
+.closing-cta {
+    background: linear-gradient(120deg, #d66b49, #a94336);
+    color: #17131a;
+    padding: 65px 0;
+}
+
+.closing-cta h2 {
+    font-size: 45px;
+}
+
+.site-footer {
+    background-color: #090e18;
+    padding: 35px 5%;
+    color: white;
+}
+
+.footer-top {
+    border-bottom: 1px solid #46516a;
+    padding-bottom: 20px;
+}
+
+.footer-bottom {
+    font-size: 13px;
+    color: #c4cbd7;
+    padding-top: 15px;
+}
+
+.footer-bottom a {
+    color: #ffad83;
+}
+
+/* Light mode */
+body.light-mode {
+    background-color: #f3f5f8;
+    background-image: none;
+    color: #202b3b;
+}
+
+body.light-mode .site-header {
+    background-color: #ffffff;
+    border-bottom-color: #d8dee8;
+}
+
+body.light-mode .brand,
+body.light-mode .primary-nav a {
+    color: #202b3b;
+}
+
+body.light-mode .intro-copy,
+body.light-mode .timeline p,
+body.light-mode .section-heading > p:last-child {
+    color: #4d596b;
+}
+
+body.light-mode .rovers-section,
+body.light-mode .discoveries-section {
+    background-color: #e8edf4;
+}
+
+body.light-mode .rover-card,
+body.light-mode .discovery-card {
+    background-color: #ffffff;
+    border-color: #d3dce8;
+    color: #202b3b;
+}
+
+body.light-mode .rover-content > p,
+body.light-mode .discovery-card p {
+    color: #4d596b;
+}
+
+body.light-mode .fact-strip {
+    border-color: #c5cedb;
+}
+
+body.light-mode .fact-strip span,
+body.light-mode .small-note {
+    color: #4d596b;
+}
+
+/* Smaller screens */
+@media screen and (max-width: 800px) {
+    .site-header {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .primary-nav {
+        display: none;
+        width: 100%;
+    }
+
+    .primary-nav.is-open {
+        display: block;
+    }
+
+    .primary-nav a {
+        display: block;
+        padding: 10px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .section-heading h2 {
+        font-size: 31px;
+    }
+
+    .intro-grid,
+    .rover-card,
+    .discovery-grid,
+    .gallery-grid {
+        flex-direction: column;
+    }
+
+    .rover-image,
+    .rover-content {
+        width: auto;
+    }
+
+    .rover-image {
+        min-height: 250px;
+    }
+
+    .rover-content {
+        padding: 25px;
+    }
+
+    .discovery-card,
+    .gallery-item {
+        width: auto;
+    }
+
+    .fact-strip {
+        justify-content: flex-start;
+    }
+}

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the history, technology, and discoveries of NASA's Mars rover missions.">
+  <meta name="author" content="Student Digital Exhibit">
+  <meta name="theme-color" content="#10131d">
+  <title>Explore Mars | A Mars Rover Digital Exhibit</title>
+  <link rel="preconnect" href="https://images-assets.nasa.gov">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Explore Mars home">
+      <span class="brand-mark" aria-hidden="true">M</span>
+      <span>EXPLORE <strong>MARS</strong></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span>
+    </button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#about">About Mars</a>
+      <a href="#rovers">The Rovers</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#discoveries">Discoveries</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-pressed="false">☾ <span>Light mode</span></button>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">A DIGITAL EXHIBIT • ROBOTIC EXPLORATION</p>
+        <h1 id="hero-title">A world waiting<br><span>to be explored.</span></h1>
+        <p class="hero-intro">Follow the robotic explorers that crossed millions of miles to investigate the red planet, uncover its past, and expand what we know about our place in the solar system.</p>
+        <a class="button button-primary" href="#rovers">Meet the rovers <span aria-hidden="true">→</span></a>
+        <p class="hero-note">Four missions. One extraordinary planet.</p>
+      </div>
+      <div class="hero-coordinate" aria-hidden="true">MARS / SOL 001</div>
+    </section>
+
+    <section class="intro section-wrap" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">01 / THE RED PLANET</p>
+        <h2 id="about-title">Why explore Mars?</h2>
+      </div>
+      <div class="intro-grid">
+        <p class="intro-lead">Mars is a rocky world with a landscape shaped by ancient rivers, volcanoes, impact craters, and powerful winds.</p>
+        <div class="intro-copy">
+          <p>Today, the planet is cold and dry on its surface, but geological features show that liquid water once flowed there. Studying Mars helps scientists understand how planets change over time and whether environments beyond Earth may once have supported life.</p>
+          <p>Rovers act as mobile laboratories. They photograph the terrain, examine rocks and soil, measure environmental conditions, and send their findings back to Earth.</p>
+          <a class="text-link" href="https://science.nasa.gov/mars/" target="_blank" rel="noopener noreferrer">Explore NASA's Mars science overview ↗</a>
+        </div>
+      </div>
+      <div class="fact-strip" aria-label="Mars facts">
+        <div><strong>4th</strong><span>planet from the Sun</span></div>
+        <div><strong>24.6 hrs</strong><span>length of a Martian day</span></div>
+        <div><strong>687</strong><span>Earth days in a Martian year</span></div>
+        <div><strong>−65°C</strong><span>average surface temperature</span></div>
+      </div>
+      <p class="small-note">Mars facts are approximate and vary by location and season.</p>
+    </section>
+
+    <section class="rovers-section" id="rovers" aria-labelledby="rovers-title">
+      <div class="section-wrap">
+        <div class="section-heading section-heading-light">
+          <p class="eyebrow">02 / THE EXPLORERS</p>
+          <h2 id="rovers-title">Meet the rovers</h2>
+          <p>Each mission built on earlier discoveries and introduced new ways to explore the Martian surface.</p>
+        </div>
+
+        <article class="rover-card">
+          <div class="rover-image rover-sojourner" role="img" aria-label="NASA's small Sojourner rover exploring the rocky Martian surface"></div>
+          <div class="rover-content">
+            <p class="rover-number">MISSION 01 / 1997</p>
+            <h3>Sojourner</h3>
+            <p class="rover-tagline">The first step on the surface.</p>
+            <p>Sojourner was the first successful wheeled rover to operate on Mars. Delivered by the Pathfinder lander, it tested the idea that a small mobile robot could investigate rocks and soil while communicating with a stationary lander.</p>
+            <dl class="mission-data">
+              <div><dt>Launch</dt><dd>December 4, 1996</dd></div>
+              <div><dt>Landing</dt><dd>July 4, 1997</dd></div>
+              <div><dt>Landing site</dt><dd>Ares Vallis</dd></div>
+            </dl>
+            <p class="discovery"><strong>Why it mattered</strong> Its successful technology demonstration helped establish the approach used by later Mars rovers.</p>
+          </div>
+        </article>
+
+        <article class="rover-card rover-card-reverse">
+          <div class="rover-image rover-spirit" role="img" aria-label="NASA's Spirit rover on the rocky terrain of Mars"></div>
+          <div class="rover-content">
+            <p class="rover-number">MISSION 02 / 2004</p>
+            <h3>Spirit</h3>
+            <p class="rover-tagline">Evidence of a watery past.</p>
+            <p>Spirit was one of NASA's twin Mars Exploration Rovers. It investigated Gusev Crater, where scientists expected to find evidence of an ancient lake. Its observations revealed rocks and minerals altered by water, providing important clues about Mars' wetter history.</p>
+            <dl class="mission-data">
+              <div><dt>Launch</dt><dd>June 10, 2003</dd></div>
+              <div><dt>Landing</dt><dd>January 4, 2004</dd></div>
+              <div><dt>Landing site</dt><dd>Gusev Crater</dd></div>
+            </dl>
+            <p class="discovery"><strong>Major discovery</strong> Spirit found evidence that water had changed Martian rocks, including mineral deposits associated with past water activity.</p>
+          </div>
+        </article>
+
+        <article class="rover-card">
+          <div class="rover-image rover-curiosity" role="img" aria-label="NASA's Curiosity rover investigating layered rocks on Mount Sharp"></div>
+          <div class="rover-content">
+            <p class="rover-number">MISSION 03 / 2012</p>
+            <h3>Curiosity</h3>
+            <p class="rover-tagline">Could Mars once support life?</p>
+            <p>Curiosity landed in Gale Crater to study whether ancient environments could have supported microbial life. Its onboard laboratory analyzes rock and soil samples, while cameras and instruments examine the geology and atmosphere.</p>
+            <dl class="mission-data">
+              <div><dt>Launch</dt><dd>November 26, 2011</dd></div>
+              <div><dt>Landing</dt><dd>August 6, 2012</dd></div>
+              <div><dt>Landing site</dt><dd>Gale Crater</dd></div>
+            </dl>
+            <p class="discovery"><strong>Major discovery</strong> Curiosity found ancient evidence of a freshwater lake environment with chemical ingredients important for life as we know it.</p>
+          </div>
+        </article>
+
+        <article class="rover-card rover-card-reverse">
+          <div class="rover-image rover-perseverance" role="img" aria-label="NASA's Perseverance rover on the surface of Mars in Jezero Crater"></div>
+          <div class="rover-content">
+            <p class="rover-number">MISSION 04 / 2021</p>
+            <h3>Perseverance</h3>
+            <p class="rover-tagline">Searching for signs of ancient life.</p>
+            <p>Perseverance explores Jezero Crater, an area that once held a lake and river delta. It studies rocks, looks for signs of ancient microbial life, and collects carefully selected samples for possible return to Earth by a future mission.</p>
+            <dl class="mission-data">
+              <div><dt>Launch</dt><dd>July 30, 2020</dd></div>
+              <div><dt>Landing</dt><dd>February 18, 2021</dd></div>
+              <div><dt>Landing site</dt><dd>Jezero Crater</dd></div>
+            </dl>
+            <p class="discovery"><strong>Mission milestone</strong> The rover is collecting and documenting rock samples that may help scientists investigate Mars' ancient habitability.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap timeline-section" id="timeline" aria-labelledby="timeline-title">
+      <div class="section-heading">
+        <p class="eyebrow">03 / A HISTORY OF EXPLORATION</p>
+        <h2 id="timeline-title">Milestones on Mars</h2>
+        <p>From a small technology demonstration to a mobile science laboratory, each rover expanded the possibilities of planetary exploration.</p>
+      </div>
+      <ol class="timeline">
+        <li><time datetime="1997">1997</time><div><h3>Sojourner arrives</h3><p>Pathfinder delivers the first successful rover to the Martian surface.</p></div></li>
+        <li><time datetime="2004">2004</time><div><h3>Spirit and Opportunity land</h3><p>The twin rovers begin exploring different regions of Mars and uncover evidence of past water.</p></div></li>
+        <li><time datetime="2012">2012</time><div><h3>Curiosity begins its mission</h3><p>The rover lands in Gale Crater to investigate ancient environmental conditions.</p></div></li>
+        <li><time datetime="2021">2021</time><div><h3>Perseverance reaches Jezero</h3><p>The rover begins exploring an ancient lake basin and collecting rock samples.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="discoveries-section" id="discoveries" aria-labelledby="discoveries-title">
+      <div class="section-wrap">
+        <div class="section-heading section-heading-light">
+          <p class="eyebrow">04 / WHAT WE HAVE LEARNED</p>
+          <h2 id="discoveries-title">Clues written in the rocks</h2>
+          <p>Rover investigations have transformed Mars from a distant point of light into a world with a complex geological history.</p>
+        </div>
+        <div class="discovery-grid">
+          <article class="discovery-card"><span>01</span><h3>Water shaped the landscape</h3><p>Ancient channels, sedimentary rocks, and water-altered minerals show that liquid water once played an important role on Mars.</p></article>
+          <article class="discovery-card"><span>02</span><h3>Some environments were habitable</h3><p>Curiosity found evidence of an ancient lake environment with conditions and chemical ingredients that could have supported microbial life.</p></article>
+          <article class="discovery-card"><span>03</span><h3>Samples preserve a record</h3><p>Perseverance collects and documents selected rocks so future scientists may study Martian materials in laboratories on Earth.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <p class="eyebrow">05 / THE MARTIAN LANDSCAPE</p>
+        <h2 id="gallery-title">A closer look</h2>
+        <p>Explore images from NASA's robotic missions. Select an image to open its source in a new tab.</p>
+      </div>
+      <div class="gallery-grid">
+        <a class="gallery-item gallery-one" href="https://images.nasa.gov/" target="_blank" rel="noopener noreferrer"><span>Martian terrain <small>NASA Image and Video Library</small></span></a>
+        <a class="gallery-item gallery-two" href="https://images.nasa.gov/" target="_blank" rel="noopener noreferrer"><span>Rover exploration <small>NASA Image and Video Library</small></span></a>
+        <a class="gallery-item gallery-three" href="https://images.nasa.gov/" target="_blank" rel="noopener noreferrer"><span>Jezero Crater <small>NASA Image and Video Library</small></span></a>
+      </div>
+      <p class="gallery-credit">Image backgrounds are loaded from NASA's public image archive. Visit the NASA Image and Video Library to explore individual mission photographs and their metadata.</p>
+    </section>
+
+    <section class="closing-cta">
+      <div class="section-wrap">
+        <p class="eyebrow">THE EXPLORATION CONTINUES</p>
+        <h2>Every discovery<br>starts with a question.</h2>
+        <p>Learn more about current and future Mars exploration through NASA's mission resources.</p>
+        <a class="button button-light" href="https://science.nasa.gov/mars/" target="_blank" rel="noopener noreferrer">Continue exploring NASA ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">M</span><span>EXPLORE <strong>MARS</strong></span></a>
+      <p>A student-created digital exhibit about robotic exploration of the red planet.</p>
+    </div>
+    <div class="footer-bottom">
+      <p>This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing this work.</p>
+      <p>Questions or comments? <a href="mailto:aajones10@ualr.edu">Email the student creator</a>.</p>
+      <p class="copyright">Educational project • Content and mission information credited to NASA resources.</p>
+    </div>
+  </footer>
+</body>
+</html>
